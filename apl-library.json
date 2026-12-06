@@ -1,0 +1,20 @@
+{
+  "name": "json2xml",
+  "package": "json2xml",
+  "version": "1.0.0",
+  "title": "مكتبة json2xml — مكتبة json2xml للغة APL للغة APL",
+  "description": "مكتبة json2xml للغة APL. كلمات عربية للغة APL تلف حزمة json2xml.",
+  "entry": "json2xml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "json2xml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "json2xml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-json2xml"
+}
