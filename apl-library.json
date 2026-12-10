@@ -3,7 +3,7 @@
  "package": "json2xml",
  "version": "1.0.0",
  "title": "مكتبة json2xml للغة APL",
- "description": "مكتبة json2xml للغة APL. كلمات عربية للغة APL تلف حزمة json2xml.",
+ "description": "تحويل JSON إلى XML بأسماء عربية: اختيار الخلفية وتوليد المخرجات.",
  "entry": "json2xml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
